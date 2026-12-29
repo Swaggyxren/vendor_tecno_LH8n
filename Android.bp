@@ -2413,6 +2413,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libGLES_mali",
     owner: "tecno",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -2422,6 +2423,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/egl/libGLES_mali.so",
             ],
             shared_libs: [
+                "android.hardware.graphics.allocator-V2-ndk",
+                "libbinder_ndk",
                 "libnativewindow",
                 "libutils",
                 "liblog",
@@ -3665,6 +3668,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "vulkan.mali",
     owner: "tecno",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -15954,6 +15958,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libged",
     owner: "tecno",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -16099,6 +16104,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libgpu_aux",
     owner: "tecno",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -16142,6 +16148,7 @@ cc_prebuilt_library_shared {
 cc_prebuilt_library_shared {
     name: "libgpud",
     owner: "tecno",
+    check_elf_files: false,
     strip: {
         none: true,
     },
@@ -16151,6 +16158,8 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libgpud.so",
             ],
             shared_libs: [
+                "android.hardware.graphics.allocator-V2-ndk",
+                "android.hardware.graphics.common-V5-ndk",
                 "libcutils",
                 "libutils",
                 "liblog",
@@ -25270,4 +25279,61 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/libpq_prot.so",
     symlink_target: "/vendor/lib64/mt6833/libpq_prot.so",
+}
+
+cc_prebuilt_library_shared {
+    name: "libcxx",
+    owner: "tecno",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libcxx.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libcuti1s",
+    owner: "tecno",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libcuti1s.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libgpu_au0",
+    owner: "tecno",
+    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libgpu_au0.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
 }

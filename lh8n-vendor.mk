@@ -1390,6 +1390,9 @@ PRODUCT_PACKAGES += \
     libgf_hal \
     libgoodixhwfingerprint \
     libgpu_aux \
+    libgpu_au0 \
+    libcxx \
+    libcuti1s \
     libgpud \
     libgralloc_extra \
     libgralloc_metadata \
